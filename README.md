@@ -32,5 +32,3 @@ C++          6 mins          ░░░░░░░░░░░░░░░░░
 
 
 
-<h2 align="left">🏆 My Honor</h2>
-
