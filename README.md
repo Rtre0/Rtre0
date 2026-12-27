@@ -1,3 +1,5 @@
+<img src="./assets/wallpaper1.gif" alt="Rtre0 banner" width="100%">
+
 ![Python terminal — import Rtre0](./assets/hello.svg)
 
 # 你好，我是 Rtre0 👋  Hi, I'm Rtre0
